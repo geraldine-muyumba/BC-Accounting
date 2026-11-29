@@ -1,29 +1,26 @@
-[Project title]
+BC-August Accounting 
 
 ## The question
-[One or two sentences: what did you want to find out, and who would care?]
-
+I wanted to analyze the company's revenue, expenses, and customers' payment behavior during the first 10 days of October for a small company located in the DR Congo. 
 ## The data
-- Source: [name of dataset](link)
-- License or terms: [e.g., CC0, public domain, or the source’s terms]
-- Size: [rows and columns, time period covered]
+- Source: BC-website
+- License or terms: public domain
+- Size: From October 1st 2026 to October 10th, 2026
 
 ## Tools
-[Excel (PivotTables, charts) / Tableau / Power BI / other]
+Excel
 
 ## What I did
-1. [Cleaned the data: removed duplicates, fixed dates, etc.]
-2. [Analyzed it: summaries, PivotTables, charts]
-3. [Checked the results: what could be misleading?]
+1. I organized the data into a table showing payments received, amounts due, and calculated revenue.
+2. I analyzed customers' payment patterns and recurring expenses to identify trends.
+3. I reviewed the results to investigate why expenses were unusually high on certain days of the month.
 
 ## What I found
-- [Finding 1, with a number]
-- [Finding 2]
-![Chart title](chart.png)
+- I observed that expenses tended to increase on days when revenue was higher.
+- Most clients start making their payments on the 5th day of the month, and three-quarters of clients pay the full amount on the same day.
 
 ## Limits and next steps
-[What the data can’t tell you, possible bias, and what you’d do with more time]
+There is insufficient information about the types of expenses the business incurs. The next step would be to collect additional expense data, categorize expenses, identify the factors contributing to high expenses, and evaluate opportunities to reduce costs.
+## File in this repository
+- August- ACC: the workbook
 
-## Files in this repository
-- `analysis.xlsx`: the workbook
-- `chart.png`: the main chart
